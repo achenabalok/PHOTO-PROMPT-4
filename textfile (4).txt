@@ -1,0 +1,32 @@
+{
+  "prompt_details": {
+    "subject": {
+      "identity": "Sydney Sweeney",
+      "appearance": "long wavy honey-blonde hair, tousled texture, soft blue eyes, natural dewy makeup, luminous skin",
+      "pose": "sitting on floor, knees tucked, leaning forward slightly, direct soulful gaze at camera, relaxed hands",
+      "clothing": "elegant white silk satin slip dress, thin spaghetti straps, flowing skirt fabric"
+    },
+    "environment": {
+      "setting": "minimalist cyclorama studio, seamless background",
+      "color_palette": "monochromatic pastel pink, soft lavender, magenta highlights, pearlescent white"
+    },
+    "lighting_and_mood": {
+      "lighting_style": "dreamy volumetric lighting, soft purple neon gels, diffused glow, high-key aesthetics, ethereal rim lighting",
+      "mood": "sensual, serene, ethereal, high-fashion editorial"
+    },
+    "camera_technical": {
+      "equipment": "Sony A7R V, 85mm f/1.4 GM lens",
+      "settings": "f/1.8 aperture for shallow depth of field, ISO 100, 1/200s shutter speed",
+      "perspective": "eye-level shot, medium full body"
+    },
+    "quality_tags": [
+      "8k resolution",
+      "ultra photorealistic",
+      "hyper-detailed skin texture",
+      "subsurface scattering on skin",
+      "masterpiece",
+      "sharp focus",
+      "vogue editorial style"
+    ]
+  }
+}
